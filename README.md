@@ -6,8 +6,6 @@
 
 Admin template and landing page built with React 19, TypeScript (strict mode), Vite 6 and Tailwind CSS v4 with its CSS-first configuration (`@theme`). It has 25 pages split into route-level chunks with `React.lazy`, a runtime theme system persisted with Zustand, interface text in three languages and an installable PWA. Authentication is a client-side mock: protected routes redirect to the login and back to the requested page after sign-in.
 
-Live preview: https://template.dev.br/preview/tailwind-admin-react/
-
 ## Pages included
 
 25 pages under `src/pages/`, each lazy-loaded as its own chunk.
@@ -128,11 +126,14 @@ i18next with browser language detection. Locale files are `src/i18n/locales/pt-B
 
 ## Related templates
 
-This is the React edition of the Tailwind Admin family, which also exists for Vue 3, Angular 19 and static HTML with the same screens and design. The static HTML edition is free as well: https://github.com/danilo62x/tailwind-admin-html. The full catalog, free and paid, is at https://template.dev.br.
+This template also exists in 4 other stacks, with the same screens and visual identity. All of them are free:
 
-## Support this project
+- Vue 3: https://github.com/danilo62x/tailwind-admin-vue3
+- Angular 19: https://github.com/danilo62x/tailwind-admin-angular
+- Laravel 11 + Filament v3: https://github.com/danilo62x/tailwind-admin-laravel
+- Static HTML: https://github.com/danilo62x/tailwind-admin-html
 
-This template is free under the MIT license. If it saves you time, you can support development with a donation of any amount at https://template.dev.br/doar?template=tailwind-admin-react.
+More free templates (admin dashboards, vertical systems and Flutter apps): https://github.com/danilo62x?tab=repositories
 
 ## License
 
